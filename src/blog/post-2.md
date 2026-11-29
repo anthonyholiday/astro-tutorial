@@ -14,3 +14,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 ## First full day in Osaka today! Burger!
 
 ## Had wagyu burger and sake last night. Good! Tnt omakase
+
+## Omakase was unreal. Walked all through Osaka home.
