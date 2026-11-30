@@ -18,3 +18,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 ## Omakase was unreal. Walked all through Osaka home.
 
 ## new week, back at it.
+
+## Went to insta360 store. Best price, plus a free gift. We'll get it there.
