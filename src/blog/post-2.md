@@ -20,3 +20,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 ## new week, back at it.
 
 ## Went to insta360 store. Best price, plus a free gift. We'll get it there.
+
+## Got the camera, now time to start filming stuff.
