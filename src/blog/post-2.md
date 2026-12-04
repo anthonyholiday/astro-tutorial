@@ -25,3 +25,4 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Spent the day inside yday. Work then true crime.
 ## Slept early, then woke up because I was too hot.
+## The weekend, so happy.
