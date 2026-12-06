@@ -28,3 +28,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 ## The weekend, so happy.
 
 ## bought some raw denim from studio d'artisan. Great jeans. Debating the black work pants.
+
+## Weekend over. Back to wokr.
