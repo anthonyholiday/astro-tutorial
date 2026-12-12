@@ -15,3 +15,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Annivsary
 
+## Blue note was great!
+
