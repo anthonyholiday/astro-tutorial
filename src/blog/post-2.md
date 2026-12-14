@@ -19,3 +19,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Weekend. Exploring with Diem.
 
+## Went to Yokohama on Sunday.
+
