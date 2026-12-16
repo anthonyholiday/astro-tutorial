@@ -25,3 +25,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Narita is so far, picked up Mum yesterday 6 hours round trip
 
+## Working on coding with Grok Bot
+
