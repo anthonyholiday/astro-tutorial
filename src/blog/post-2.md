@@ -23,3 +23,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Mum arrives today
 
+## Narita is so far, picked up Mum yesterday 6 hours round trip
+
