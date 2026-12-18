@@ -27,3 +27,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Working on coding with Grok Bot
 
+## Getting ready for Christmas
+
