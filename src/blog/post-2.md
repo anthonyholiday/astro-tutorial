@@ -34,3 +34,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Heading to Vietnam soon.
 
+## Last day in our place, heading to Narita tonight, then Vietnam tomorrow.
+
