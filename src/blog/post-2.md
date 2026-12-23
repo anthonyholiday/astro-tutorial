@@ -36,3 +36,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Last day in our place, heading to Narita tonight, then Vietnam tomorrow.
 
+## First day in Vietnam.
+
