@@ -38,3 +38,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## First day in Vietnam.
 
+## First full day in Vietnam. Exploring and taking in the sights. HOt.
+
