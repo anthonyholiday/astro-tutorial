@@ -42,3 +42,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Christmas eve dinner was really good, really enjoyed!
 
+## Second night Canada Christmas dinner.
+
