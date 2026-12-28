@@ -44,3 +44,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Second night Canada Christmas dinner.
 
+## Tired. Need to eat better.
+
