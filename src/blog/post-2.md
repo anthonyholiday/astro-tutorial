@@ -46,3 +46,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Tired. Need to eat better.
 
+## Kind of over Vietnam.
+
