@@ -46,5 +46,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Tired. Need to eat better.
 
-## Kind of over Vietnam.
+## Kind of over Vietnam. I want to go back to Japan or back to NA.
 
