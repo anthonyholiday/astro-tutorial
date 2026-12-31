@@ -48,3 +48,5 @@ After a successful first week learning Astro, I decided to try some more. I wrot
 
 ## Kind of over Vietnam. I want to go back to Japan or back to NA.
 
+## Canada big W over Norway.
+
